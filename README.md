@@ -3,7 +3,7 @@
 `xH-SiC.py` berechnet die elektronische Bandstruktur von xH-SiC mit einem empirischen sp³s\*-Tight-Binding-Modell und speichert sie als Diagramm ab.
 
 ![Bandstruktur von 2H-SiC](2H-SiC.png)
-![Bandstruktur von 4H-SiC](bandstruktur.png)
+![Bandstruktur von 4H-SiC](4H-SiC.png)
 ![Bandstruktur von 6H-SiC](6H-SiC.png)
 
 
